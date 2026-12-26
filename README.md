@@ -74,7 +74,7 @@ docker run -d \
 
 Now open:
 
-> [http://localhost:8080](http://localhost:8183)
+> [http://localhost:8080](http://localhost:8080)
 
 ---
 
