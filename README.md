@@ -156,3 +156,5 @@ Feel free to fork the repo, open issues, or submit pull requests with:
 ---
 
 Enjoy exploring cryptography! 🔐✨
+
+Made by [Albert Gabor](https://alberyt.xyz/).
