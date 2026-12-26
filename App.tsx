@@ -122,6 +122,10 @@ function App() {
                 algorithms={filteredAlgorithms} 
                 onSelect={setSelectedAlgoName} 
             />
+
+            <footer className="max-w-7xl mx-auto px-4 pb-10 text-center text-sm text-gray-600 dark:text-gray-400">
+                Made by <a href="https://alberyt.xyz/" className="inline-block py-3 underline underline-offset-4 hover:text-primary-600 dark:hover:text-primary-400">Albert Gabor</a>
+            </footer>
         </main>
       )}
     </div>
