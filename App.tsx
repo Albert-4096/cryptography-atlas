@@ -48,6 +48,11 @@ function App() {
     });
   }, [searchQuery, activeCategory]);
 
+  const openAlgorithm = (name: string) => {
+    setSelectedAlgoName(name);
+    (window as any).umami?.track('algorithm-open', { algorithm: name });
+  };
+
   const selectedAlgorithm = ALGORITHMS.find(a => a.name === selectedAlgoName);
 
   const categories = ["All", "Symmetric", "Asymmetric", "Hash", "Key Exchange"];
@@ -120,7 +125,7 @@ function App() {
             {/* Grid */}
             <AlgorithmGrid 
                 algorithms={filteredAlgorithms} 
-                onSelect={setSelectedAlgoName} 
+                onSelect={openAlgorithm} 
             />
 
             <footer className="max-w-7xl mx-auto px-4 pb-10 text-center text-sm text-gray-600 dark:text-gray-400">

@@ -26,6 +26,7 @@ const AlgorithmDetail: React.FC<AlgorithmDetailProps> = ({ algorithm, onBack }) 
 
   // Mock "Crypto" Functions for Demo
   const runDemo = () => {
+    (window as any).umami?.track('demo-run', { algorithm: algorithm.name });
     setIsAnimating(true);
     setDemoStep(0);
     
